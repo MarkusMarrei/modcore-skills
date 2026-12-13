@@ -1,0 +1,62 @@
+# ModCore Baseline .gitignore Template for AI / Python / Node / Mobile Projects
+
+# Secrets, tokens & local provider configs
+.env
+.env.*
+!.env.example
+providers.json
+*secret*
+*token*
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend / Monorepo builds
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Local AI model weights & large binaries (download via runtime scripts instead)
+*.gguf
+*.safetensors
+*.onnx
+*.bin
+*.pt
+*.pth
+models/
+uploads/
+temp_audio/
+
+# Local databases & runtime state
+*.db
+*.sqlite
+*.sqlite3
+
+# Mobile / Android build artifacts
+android/.gradle/
+android/app/build/
+*.apk
+*.aab
+
+# OS & Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Explicitly keep documentation screenshots & showcase assets
+!docs/
+!docs/**
+!docs/screenshots/**

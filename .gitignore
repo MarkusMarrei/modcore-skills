@@ -1,0 +1,23 @@
+# Secrets & environment
+.env
+.env.*
+*token*
+*secret*
+
+# Python bytecode & local caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS & IDE noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Keep docs and skill assets intact
+!docs/
+!docs/**
+!skills/
+!skills/**
