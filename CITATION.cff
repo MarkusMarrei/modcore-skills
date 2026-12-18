@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use ModCore Skills or reference its empirical boundary conditions, please cite both the repository and the Zenodo Technical Report."
+title: "ModCore Skills"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: "Apache-2.0"
+doi: "10.5281/zenodo.25378909"
+repository-code: "https://github.com/MarkusMarrei/modcore-skills"
+url: "https://zenodo.org/records/25378909"
+authors:
+  - family-names: "Marrei"
+    given-names: "Markus"
+    orcid: "https://orcid.org/0009-0008-8098-2652"
+keywords:
+  - "agent-skills"
+  - "skill-md"
+  - "ai-coding-agents"
+  - "progressive-disclosure"
+  - "local-llm"
+  - "lora-finetuning"
+  - "mcp"
+  - "anti-patterns"
+preferred-citation:
+  type: report
+  title: "ModCore Skills: Cross-Project Empirical Engineering Playbook, Boundary Conditions, and Progressive-Disclosure Agent Skill Architecture"
+  authors:
+    - family-names: "Marrei"
+      given-names: "Markus"
+      orcid: "https://orcid.org/0009-0008-8098-2652"
+  year: 2026
+  month: 12
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25378909"
+  url: "https://zenodo.org/records/25378909"
+  institution:
+    name: "Zenodo"
